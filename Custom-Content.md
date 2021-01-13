@@ -63,6 +63,8 @@ Available custom content
 
 ## Glowsticks
 - Glowsticks.json
+Custom glowsticks work by matching names with the `PublicName` of a glowstick in `GameData_ItemDataBlock`.To add a new glowstick, create a new glowstick item in `GameData_ItemDataBlock` and have it's `PublicName` match the name property of a glowstick in the Glowsticks.json folder
+
 ```json
 {
   "Glowsticks": [
