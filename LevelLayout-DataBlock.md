@@ -1,4 +1,4 @@
-# Creating an Expedition
+# Level
 This is the basic setup for an expedition, and the zones will be defined in the "Zones" list. You can see how to create zones below.
 
 **Zones** is a list of all of the zones in the expedition, see below on how to create levels.
